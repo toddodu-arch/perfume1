@@ -1,0 +1,91 @@
+body {
+  background: #f2ebe3;
+}
+
+
+
+.per {
+  margin: 50px auto;
+  display: flex;
+  width: 650px;
+  justify-content: flex-start;
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.image {
+  width: 300px;
+}
+
+.script {
+  width: 400px;
+  padding: 30px;
+  background: white;
+}
+
+.name {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+h3 {
+  width: 250px;
+  font-size: 35px;
+  font-family: "Fraunces", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 0;
+}
+
+.text {
+  color: #6c7289;
+  font-size: 20px;
+  width: 270px;
+  margin-bottom: 0;
+}
+
+.mucho {
+  margin-top: 0;
+}
+
+
+.much {
+  display: inline-block;
+  font-size: 35px;
+  color: #3c8067;
+  
+  
+  font-family: "Fraunces", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 0;
+}
+
+.many {
+  display: inline-block;
+  font-size: 15px;
+  color: #6c7289;
+  text-decoration: line-through;
+  vertical-align: 3px;
+  margin-left: 20px;
+}
+
+button {
+  width: 260px;
+  padding: 20px 80px;
+  background: #3c8067;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+}
